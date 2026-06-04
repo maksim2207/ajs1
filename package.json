@@ -1,20 +1,10 @@
 {
-  "name": "@maksim220717/ajs1",
-  "version": "1.0.0",
-  "description": "",
-  "homepage": "https://github.com/maksim2207/ajs1#readme",
-  "bugs": {
-    "url": "https://github.com/maksim2207/ajs1/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+ssh://git@github.com/maksim2207/ajs1.git"
-  },
-  "license": "ISC",
-  "author": "",
-  "type": "commonjs",
-  "main": "src/index.js",
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": [
+    "src"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/index.js"
   }
 }
